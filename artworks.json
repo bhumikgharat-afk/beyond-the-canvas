@@ -277,5 +277,32 @@
     "description": "A colourful commissioned portrait.",
     "image": "art-31.jpg",
     "section": "Commission Works"
+  },
+  {
+    "id": 32,
+    "title": "The Sideways Glance",
+    "medium": "Oil on canvas",
+    "category": "Painting",
+    "description": "20 × 20 inches.",
+    "image": "art-32.jpeg",
+    "section": "Portrait Studies"
+  },
+  {
+    "id": 33,
+    "title": "Childhood Hues",
+    "medium": "Acrylic on canvas",
+    "category": "Painting",
+    "description": "27 × 36 inches.",
+    "image": "art-33.jpeg",
+    "section": "Paintings"
+  },
+  {
+    "id": 34,
+    "title": "माआई",
+    "medium": "Oil on canvas",
+    "category": "Painting",
+    "description": "20 × 24 inches.",
+    "image": "art-34.jpeg",
+    "section": "Paintings"
   }
 ]
